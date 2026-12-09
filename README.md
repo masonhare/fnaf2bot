@@ -1,4 +1,4 @@
-<img width="667" height="283" alt="image" src="https://github.com/user-attachments/assets/6f788a6a-9f3e-4ef5-a1b8-f0587d036bdf" />
+<p align="center"><img width="667" height="283" alt="image" src="https://github.com/user-attachments/assets/6f788a6a-9f3e-4ef5-a1b8-f0587d036bdf" />
 
 <h1 align="center">Jason Clone</h1>
 
