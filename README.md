@@ -1,4 +1,4 @@
-A multithreaded autonomous gameplay bot for Five Nights at Freddy's 2 using C++, OpenCV, and native Win32 APIs, successfully completing the maximum-difficulty 10/20 mode across multiple independent runs.
+A multithreaded autonomous gameplay bot for Five Nights at Freddy's 2 using C++, OpenCV, and native Win32 APIs, successfully completing 10/20 mode across multiple independent runs.
 
 • Computer Vision & Screen-Based State Detection: Implemented screen capture using Win32 GDI (BitBlt, GetBitmapBits), OpenCV grayscale conversion, and normalized cross-correlation template matching (TM_CCOEFF_NORMED) with configurable similarity thresholds. Developed lower-latency detection routines using GetPixel, RGB channel comparisons, and color-based heuristics to identify animatronics and detect blackout events.
 
